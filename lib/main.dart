@@ -43,7 +43,7 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
   final List<Widget> _screens = [
     const HomeScreen(), // Pantalla del Integrante A
     const Center(child: Text('Pantalla de Reservas (Próximamente)', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold))),
-    /*const MapScreen(),  Pantalla del Integrante C*/
+    const MapScreen(),
   ];
 
   @override
